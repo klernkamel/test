@@ -1,0 +1,12 @@
+{
+    "@@locale": "ru",
+    "homeTitle": "Главная",
+    "goToCreateOrder": "Перейти к созданию заказа",
+    "createOrderTitle": "Создание заказа",
+    "createOrderButton": "Создать заказ",
+    "retryBtn": "Повторить",
+    "orderSuccessMsg": "Заказ успешно создан!",
+    "orderIdLabel": "ID заказа",
+    "statusLabel": "Статус",
+    "paymentUrlLabel": "Ссылка на оплату"
+}

@@ -1,0 +1,52 @@
+name: test_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Networking
+  dio: ^5.7.0
+  retrofit: ^4.9.2
+
+  # State management
+  flutter_bloc: ^9.0.0
+  bloc: ^9.0.0
+
+  # Code generation annotations
+  freezed_annotation: ^3.0.0
+  json_annotation: ^4.11.0
+
+  # Navigation
+  go_router: ^17.1.0
+
+  # DI
+  get_it: ^9.2.1
+  injectable: ^2.5.0
+  intl: ^0.20.2
+  flutter_screenutil: ^5.9.3
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Code generators
+  build_runner: ^2.4.14
+  freezed: ^3.0.0
+  json_serializable: ^6.9.4
+  retrofit_generator: ^10.2.3
+  injectable_generator: ^2.7.0
+  go_router_builder: ^4.2.0
+
+flutter:
+  uses-material-design: true
+  generate: true
